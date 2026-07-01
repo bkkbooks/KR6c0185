@@ -1,0 +1,102 @@
+canonical_identifier: bkk:krp/KR6c0185/v1
+canonical_location: https://kanripo.org/bkk/KR6c0185/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 般若心經彙纂
+  identifiers:
+    alt_id:
+    - X26n0566
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X26/X26n0566.xml
+    old_id: X26n0566
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0185_000.yaml, hash: 'sha256:9d18ce508a762404f895a344cd307a82fbebb63b12c02028105710150427a299'}
+  - {seq: 1, filename: KR6c0185_001.yaml, hash: 'sha256:f22f5b8d731e3dc5e88defd0dcb2800e149aa2fa516ab52b2e35f5cbd4c9d2bc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6c0185_001.markers.yaml, hash: 'sha256:613d6daea869854611d4beb4cdb653aed33473d19fb2bec6e674a608ceee0ac3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0185_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 14678
+  label: 般若心經彙纂
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0185_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0185_X_001-mulu-2
+    span:
+    - body
+    - 559
+    - 559
+  label: 原起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0185_X_001-mulu-3
+    span:
+    - body
+    - 1325
+    - 1325
+  label: 讀法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0185_X_001-mulu-4
+    span:
+    - body
+    - 2150
+    - 2150
+  label: 凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0185_X_001-mulu-5
+    span:
+    - body
+    - 2545
+    - 2545
+  label: 全經大旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0185_X_001-mulu-6
+    span:
+    - body
+    - 3354
+    - 3354
+  label: 註解
+  type: mulu
+  level: 1
+hash: sha256:a831741e8ddd71a2af086ba61a2cf14464eea92f539bc243b838d3ba20b8a4d1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
